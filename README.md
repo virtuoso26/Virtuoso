@@ -102,15 +102,6 @@ xcopy /e /i lessons dist\lessons
 
 На каждый коммит GitHub Actions собирает проект на Windows и проверяет, что в `dist` появились `Virtuoso.exe` и все три файла уроков.
 
-## Как выпустить релиз
-
-Релизы создаются автоматически при публикации тега:
-
-```
-git tag v1.0.0
-git push origin v1.0.0
-```
-
 Workflow [`release.yml`](.github/workflows/release.yml) соберёт `exe` на Windows, упакует его вместе с `lessons` и `source` и опубликует релиз.
 
 ## Известные проблемы
