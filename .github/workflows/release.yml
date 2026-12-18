@@ -1,0 +1,41 @@
+name: release
+
+# Релиз создаётся при публикации тега вида v1.0.0:
+#   git tag v1.0.0 && git push origin v1.0.0
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Сборка через build.bat
+        shell: cmd
+        run: build.bat
+
+      - name: Подготовка архива
+        shell: pwsh
+        run: |
+          $root = "pkg/Virtuoso"
+          New-Item -ItemType Directory -Force "$root/source" | Out-Null
+          Copy-Item dist/Virtuoso.exe $root/
+          Copy-Item lessons "$root/lessons" -Recurse
+          Copy-Item src/Virtuoso.cs "$root/source/"
+          Copy-Item .github/release/build.bat "$root/source/"
+          Copy-Item LICENSE $root/
+          Compress-Archive -Path $root -DestinationPath "Virtuoso-${{ github.ref_name }}.zip"
+
+      - name: Создание релиза
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ github.ref_name }}" "Virtuoso-${{ github.ref_name }}.zip" `
+            --title "Виртуоз ${{ github.ref_name }}" `
+            --notes-file .github/release/notes.md
