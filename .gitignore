@@ -1,0 +1,16 @@
+# Результаты сборки
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+
+# Файлы, которые программа создаёт при работе рядом с exe
+profiles.txt
+crash.log
+
+# Секреты и служебное
+*token*
+.vs/
+*.user
+Thumbs.db

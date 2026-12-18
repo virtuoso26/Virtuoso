@@ -1,0 +1,25 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Сборка через build.bat
+        shell: cmd
+        run: build.bat
+      - name: Проверка результата
+        shell: pwsh
+        run: |
+          foreach ($f in 'dist/Virtuoso.exe','dist/lessons/ru.txt','dist/lessons/en.txt','dist/lessons/num.txt') {
+            if (-not (Test-Path $f)) { throw "Нет файла $f" }
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Virtuoso
+          path: dist/

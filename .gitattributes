@@ -1,0 +1,6 @@
+# Git сам нормализует переводы строк
+* text=auto
+*.bat text eol=crlf
+*.cs  text eol=lf
+*.md  text eol=lf
+*.yml text eol=lf
