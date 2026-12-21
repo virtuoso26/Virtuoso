@@ -67,7 +67,7 @@ class Profile {
             if (File.Exists(FilePath))
                 foreach (var line in File.ReadAllLines(FilePath, Encoding.UTF8)) {
                     try {
-                        var a = line.Split('|');
+                        var a = line.Split(new[] { '|' });
                         if (a.Length < 8 || a[0].Trim() == "") continue;
                         res.Add(new Profile {
                             Name = a[0], Level = Clamp(int.Parse(a[1]), 0, 2), Course = Clamp(int.Parse(a[2]), 0, 2),
@@ -114,6 +114,7 @@ class MainForm : Form {
     [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
     public static void EnableDpiAwareness() { try { SetProcessDPIAware(); } catch { } }
 
+    const float StripW = 130f; // длина полосок строк урока: одинаковая для всех (как у строк первых уроков русского курса)
     static readonly Color Green = Color.FromArgb(34, 160, 90), Yellow = Color.FromArgb(230, 165, 0), Red = Color.FromArgb(215, 60, 55),
         Ink = Color.FromArgb(30, 36, 48), Grey = Color.FromArgb(125, 133, 148), Track = Color.FromArgb(218, 222, 230), Accent = Color.FromArgb(55, 105, 220);
 
@@ -198,6 +199,7 @@ class MainForm : Form {
         base.OnKeyDown(e);
         if (p == null || L == null) return;
         if (e.KeyCode == Keys.Enter && over) { e.SuppressKeyPress = true; LoadLesson(p.Next[p.Course]); return; }
+        if (e.KeyCode == Keys.Escape) { e.SuppressKeyPress = true; RestartLine(); return; }
         if (p.Course != 2 || e.Control || e.Alt) return;
         var k = e.KeyCode; char c;
         if (k >= Keys.NumPad0 && k <= Keys.NumPad9) c = (char)('0' + (k - Keys.NumPad0));
@@ -212,6 +214,16 @@ class MainForm : Form {
             return;
         }
         e.SuppressKeyPress = true; Press(c);
+    }
+
+    // Esc: строка начинается заново. Статистика урока не сбрасывается: набранное остаётся в total
+    // (как после неудачной попытки строки), время засчитывается до последнего нажатия.
+    void RestartLine() {
+        if (L == null || over || line.Keys == 0) return;
+        lessonTicks += t1; sw.Reset(); t1 = t2 = 0;
+        line = new Stat(); shown = new Stat(); typed.Clear(); pos = 0;
+        msg = "Строка начата заново"; msgColor = Grey;
+        Invalidate();
     }
 
     protected override void OnKeyPress(KeyPressEventArgs e) {
@@ -292,7 +304,7 @@ class MainForm : Form {
             float step = Math.Min(14f, 190f / L.Lines.Count);
             for (int i = 0; i < L.Lines.Count; i++)
                 using (var b = new SolidBrush(i < li ? Green : i == li ? Accent : Track))
-                    g.FillRectangle(b, 40, 385 + i * step, Math.Min(130, L.Lines[i].Length * 2.2f), step * .6f);
+                    g.FillRectangle(b, 40, 385 + i * step, StripW, step * .6f);
 
             var cur = line.Keys > 0 ? line : shown;
             Draw(g, "СТРОКА", f, Grey, new RectangleF(200, 405, 90, 30), fmt);
