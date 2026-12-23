@@ -39,7 +39,7 @@
 1. Скачайте архив `Virtuoso-*.zip` со страницы [**последнего релиза**](https://github.com/virtuoso26/Virtuoso/releases/latest) (раздел Assets) и распакуйте его.
 2. Запустите `Virtuoso.exe`. Папка `lessons` должна лежать рядом.
 
-В архиве: `Virtuoso.exe`, папка `lessons` и папка `source` с исходным кодом и своим `build.bat`. Все релизы: [Releases](https://github.com/virtuoso26/Virtuoso/releases).
+В архиве: `Virtuoso.exe`, папка `lessons` и папка `source` с исходным кодом, значком и своим `build.bat`. Все релизы: [Releases](https://github.com/virtuoso26/Virtuoso/releases).
 
 **Или соберите сами** (за несколько секунд, ничего устанавливать не нужно):
 
@@ -71,6 +71,7 @@
 
 ```
 ├── src/Virtuoso.cs      весь исходный код (один файл, C# 5)
+├── src/logo.ico         значок программы (вшивается в exe при сборке)
 ├── lessons/             уроки трёх курсов: ru.txt, en.txt, num.txt
 ├── docs/
 │   ├── SCORING.md       как считаются показатели
@@ -94,10 +95,13 @@
 
 ```bat
 %WINDIR%\Microsoft.NET\Framework\v4.0.30319\csc.exe /target:winexe /codepage:65001 ^
-  /out:dist\Virtuoso.exe /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll ^
+  /out:dist\Virtuoso.exe /win32icon:src\logo.ico /resource:src\logo.ico,logo.ico ^
+  /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll ^
   src\Virtuoso.cs
 xcopy /e /i lessons dist\lessons
 ```
+
+Ключ `/win32icon` задаёт значок самого файла в проводнике, `/resource` вшивает значок для окна и панели задач. Чтобы поставить свой значок, замените `src\logo.ico` и соберите заново.
 
 Код намеренно совместим с C# 5, чтобы собираться штатным компилятором Windows без Visual Studio.
 
@@ -122,7 +126,7 @@ Workflow [`release.yml`](.github/workflows/release.yml) соберёт `exe` н�
 
 Оригинальный «Виртуоз» выпущен АО «АГАМА» (пакет датирован январём 1993 года), версия для Windows 3.x написана на Turbo Pascal for Windows и работала только с русской раскладкой. Этот проект независимая переработка: правила оценки восстановлены дизассемблированием оригинального `VIRT.EXE`, интерфейс и код написаны заново. Программы и файлы оригинала в репозиторий не включены.
 
-- Русские уроки (`lessons/ru.txt`) взяты из оригинала. Клавиша Ё, которая в старой раскладке обозначалась символами `` ` `` и `~`, заменена на `ё` и `Ё`. Права на тексты этих уроков принадлежат авторам оригинала.
+- Русские уроки (`lessons/ru.txt`) взяты из оригинала. Клавиша Ё, которая в старой раскладке обозначалась символом `` ` ``, заменена на `ё`. Символ `~`, стоявший в начале части строк (его назначение неизвестно), убран. Права на тексты этих уроков принадлежат авторам оригинала.
 - Английские (`en.txt`) и цифровые (`num.txt`) уроки составлены заново для этого проекта.
 
 С авторами оригинала проект не связан и не претендует на их торговые марки.
