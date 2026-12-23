@@ -22,6 +22,15 @@ static class App {
         return AppDomain.CurrentDomain.BaseDirectory;
     }
 
+    // Значок окна и панели задач: logo.ico, вшитый в exe при сборке (/resource:logo.ico,logo.ico).
+    // Значок самого файла в проводнике задаётся отдельно ключом /win32icon (см. build.bat).
+    public static Icon LoadIcon() {
+        try {
+            using (var s = System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream("logo.ico"))
+                return s == null ? null : new Icon(s);
+        } catch { return null; }
+    }
+
     // Любая необработанная ошибка: пишем crash.log рядом с exe и показываем текст
     public static void Fail(Exception ex) {
         string text = ex == null ? "неизвестная ошибка" : ex.ToString();
@@ -130,6 +139,7 @@ class MainForm : Form {
 
     public MainForm() {
         Text = "Виртуоз";
+        var icon = App.LoadIcon(); if (icon != null) Icon = icon;
         float d = 1f;
         try { using (var gr = Graphics.FromHwnd(IntPtr.Zero)) d = gr.DpiX / 96f; } catch { }
         if (d < 1f || d > 4f) d = 1f;
@@ -343,6 +353,7 @@ class ProfileDialog : Form {
     public Profile Result;
     public ProfileDialog(List<Profile> all, Profile current) {
         Text = "Список учеников"; FormBorderStyle = FormBorderStyle.FixedDialog;
+        var icon = App.LoadIcon(); if (icon != null) Icon = icon;
         MaximizeBox = MinimizeBox = false; ShowInTaskbar = false; StartPosition = FormStartPosition.CenterParent;
         AutoScaleMode = AutoScaleMode.Dpi; AutoScaleDimensions = new SizeF(96f, 96f);
         Font = new Font("Segoe UI", 9.5f);

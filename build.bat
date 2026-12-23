@@ -13,6 +13,7 @@ if not exist "%CSC%" (
 
 if not exist dist mkdir dist
 "%CSC%" /nologo /target:winexe /optimize+ /codepage:65001 /out:dist\Virtuoso.exe ^
+    /win32icon:src\logo.ico /resource:src\logo.ico,logo.ico ^
     /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll ^
     src\Virtuoso.cs
 if errorlevel 1 (

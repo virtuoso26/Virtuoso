@@ -27,6 +27,7 @@ jobs:
           Copy-Item dist/Virtuoso.exe $root/
           Copy-Item lessons "$root/lessons" -Recurse
           Copy-Item src/Virtuoso.cs "$root/source/"
+          Copy-Item src/logo.ico "$root/source/"
           Copy-Item .github/release/build.bat "$root/source/"
           Copy-Item LICENSE $root/
           Compress-Archive -Path $root -DestinationPath "Virtuoso-${{ github.ref_name }}.zip"
