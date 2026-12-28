@@ -1,6 +1,7 @@
 ﻿LESSON 1. HOME ROW.
 
 Основная позиция: A-S-D-F   J-K-L-;
+INFO_EN: Home position: A-S-D-F   J-K-L-;
 TEXT:
 jfjff fjfff fjjff fjfff fjfff fjjff jfffj ffffj
 kdddd kkkkk ddkdk dkkdd kkkkk ddkkd dkkkk kdkkd
@@ -15,6 +16,7 @@ ENDEX.
 LESSON 2. INDEX FINGERS.
 
 после каждого удара возвращайте пальцы в основную позицию
+INFO_EN: return your fingers to the home position after every stroke
 TEXT:
 rfymt grvfr tvnvy tvjyn rvbfv fffmy ytyjt jgnnh
 vmttb tmmnr hbfrf gnmvh rfgnh ynvut mvfjr rvjfv
@@ -29,6 +31,7 @@ ENDEX.
 LESSON 3. MIDDLE AND RING FINGERS.
 
 средние и безымянные пальцы
+INFO_EN: middle and ring fingers
 TEXT:
 ww.xi wk,es ko,cl xxlid kiwwl swkec ew.so sedwx
 ccxld ..lsd xeeci oel.k clkxl w.ddd kxoiw kioee
@@ -43,6 +46,7 @@ ENDEX.
 LESSON 4. LITTLE FINGERS.
 
 мизинцы
+INFO_EN: little fingers
 TEXT:
 zpzzp qz/zp pqzap paqpa pqqp/ zpaaq q/apq //z/a
 aqqpp azaqp zq/pq /aa/p /apa/ aqp/a pzqaa aq/qz
@@ -57,6 +61,7 @@ ENDEX.
 LESSON 5. COMMON WORDS.
 
 все буквы
+INFO_EN: all the letters
 TEXT:
 or turn pay week week they lad lad day just down
 aqua will truth ran truth come week apple to he
@@ -72,6 +77,7 @@ ENDEX.
 LESSON 6. FREQUENT SYLLABLES.
 
 набирайте слитно и ритмично
+INFO_EN: type smoothly and rhythmically
 TEXT:
 ananof anannt ananse ananen ananal ananat ananan
 ououof ououst ououio ouount ououat ououis ououon
@@ -87,6 +93,7 @@ ENDEX.
 LESSON 7. SENTENCES.
 
 предложения, содержащие все буквы
+INFO_EN: sentences that use every letter
 TEXT:
 the quick brown fox jumps over the lazy dog.
 pack my box with five dozen liquor jugs.
@@ -99,6 +106,7 @@ LESSON 8. NUMBER ROW.
 
 цифры верхнего ряда
 RELIEF: 20
+INFO_EN: digits of the number row
 TEXT:
 47 00 74 04 32 87 65 27 47 35 78 81 07 93 61 78 21
 43 49 62 08 94 89 16 96 78 43 79 20 61 55 77 11 27
@@ -113,6 +121,7 @@ LESSON 9. CAPITAL LETTERS.
 
 Shift нажимает мизинец другой руки
 RELIEF: 30
+INFO_EN: press Shift with the little finger of the other hand
 TEXT:
 Each DESK At Nut Hurt Write She PLAN Hall Ask Made
 And Been Other Of Could Their NUT Great Come Were
@@ -128,6 +137,7 @@ LESSON 10. SYMBOLS.
 
 знаки верхнего регистра
 RELIEF: 40
+INFO_EN: shifted symbols
 TEXT:
 $:# ?_? !*+ ?$: !#? "$@ ?)" ^?+ #:* @?? &"! _@*
 $*@ _^# ^$+ !#+ *(? #*" #%& &$# !%) "%^ :#% *@^
