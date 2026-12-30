@@ -11,7 +11,7 @@
 
 ## Скриншоты
 
-<img src="docs/screenshots/Main_Window_Rus.png" alt="Экран тренировки" width="700"> <img src="docs/screenshots/Main_Window_Eng.png" alt="Экран тренировки" width="700">
+<img src="docs/screenshots/Main_Window_Rus.png" alt="Экран тренировки" width="400">  <img src="docs/screenshots/Main_Window_Eng.png" alt="Экран тренировки" width="400">
 
 ## Что умеет
 
