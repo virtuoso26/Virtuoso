@@ -1,96 +1,263 @@
 ﻿LESSON 1. HOME ROW.
 
 Основная позиция: A-S-D-F   J-K-L-;
+Бугорки на F и J помогают найти её вслепую, пробел - большим пальцем
 INFO_EN: Home position: A-S-D-F   J-K-L-;
+INFO_EN: Find it by the bumps on F and J; press Space with your thumb
 TEXT:
-jfjff fjfff fjjff fjfff fjfff fjjff jfffj ffffj
-kdddd kkkkk ddkdk dkkdd kkkkk ddkkd dkkkk kdkkd
-sslll sslll sllll lssss ssssl sllss lllss lllll
-aa;aa ;aaaa a;aaa ;a;;; ;aa;; ;;;aa a;;;a aa;aa
-dsdss sfssf daadf dsdfd dasas fsdsf afdaa fsfsf
-jkkkj k;k;l kkjjj k;kkj lklkl l;kjl ;;kkj ;kjkk
-;saff jas;a s;kfj ;;fjf ;dlsl ;ksfl sfjsd kdjd;
-fdllk lfkks kak;; alkjs sfssj jadjd ljld; ksjad
-all as flask add as all as dad a fall lad sad all
+jkkjk kjkkj jkjjk kkjkj jjkjk jkjkk kjkjj jkjkj kkjkj jjkjk
+assas sassa asaas ssasa aasas asass sasaa asasa ssasa aasas
+ja ka jak kaj sa kas a saj ask asks ska sass
+dffdf fdffd dfddf ffdfd ddfdf dfdff fdfdd dfdfd ffdfd ddfdf
+aj as ad add adds ask asks dad dads sad fad fads sasj
+jaffa ask asks dad dads sad sad fad fads add adds jaffa
+l;;l; ;l;;l l;ll; l;ll; ;;l;l ll;l; l;l;; ;l;ll l;l;l ll;l;
+la la all all alas alas lad lad lass lass fall fall flask
+all; lad; sad; ask; fall; dad; flask; salad; lass; alas;
+ask a lad; a flask falls; a lass adds a salad; all sad;
+dad asks all lads; add a salad; a fad flask; salsa falls;
 ENDEX.
-LESSON 2. INDEX FINGERS.
+LESSON 2. INDEX FINGERS: G AND H.
 
-после каждого удара возвращайте пальцы в основную позицию
-INFO_EN: return your fingers to the home position after every stroke
+после каждого удара возвращайте указательные пальцы на F и J
+INFO_EN: return your index fingers to F and J after every stroke
 TEXT:
-rfymt grvfr tvnvy tvjyn rvbfv fffmy ytyjt jgnnh
-vmttb tmmnr hbfrf gnmvh rfgnh ynvut mvfjr rvjfv
-fvtbr fbhgj vyntt yfgvg rhufh fvvnt guyrn muhbm
-jsybr gnan; sjtfj vau;j hdyun dtfdf ;hjvd smrdm
-sjfnl jyghh ulfdj hhyhf ldndm vtjmy tfjjv amhvg
-mrvfl gftdh vtbfs sgj;h rltna uulms hmjgf jkvbr
-many run dad salad an salad all hall gun sun mud
-bar hurt bar far lad mud glass flash fall half
-mud fall that flash hunt shall and glass as may
+ghhgh hghhg ghggh hhghg gghgh ghghh hghgg ghghg hhghg gghgh
+fgf jhj fgf jhj gag has gas hag jag fgf jhj lag sag had
+has had hash ash dash gash lash sash gala gag hag aha saga
+half hall shall shah glad flag flags flash gas glass lash
+a lass had a flag; dad has a glass; ask a gal; ha ha ha;
+flags flash; lads dash; a gas gala; a hag had a gag;
+a glad lad shall dash; add half a salad; a gala hall;
+dad has a glass flask; a lass has had half a salad;
 ENDEX.
-LESSON 3. MIDDLE AND RING FINGERS.
+LESSON 3. INDEX FINGERS: TOP ROW.
 
-средние и безымянные пальцы
-INFO_EN: middle and ring fingers
+R и T - левым указательным, Y и U - правым
+INFO_EN: R and T with the left index finger, Y and U with the right one
 TEXT:
-ww.xi wk,es ko,cl xxlid kiwwl swkec ew.so sedwx
-ccxld ..lsd xeeci oel.k clkxl w.ddd kxoiw kioee
-lisxi xiew. lkeei sllwd kilw, ise., .w,lw iek.x
-khohy lth.w gofbs wfst, ;krdc odm,i rldku w;bkc
-veils s,dkd fy,jd kdyeu jsh.l kss.f amg,e ikvir
-jykwl xthfs j;onu iiyvx ,jgnv ,yjll dlslh dnh;i
-as turn but owl flask when by fun half week and
-week ask from do your desk at hat week lad more
-has shall do truth each oil did water hunt ice
+rttrt trttr rtrrt ttrtr rrtrt rtrtt trtrr rtrtr ttrtr rrtrt
+art rat tar rats arts tart star stat start dart darts tart
+at sat hat fat that flat half halt last fast salt raft drag
+far jar ark hark lard hard dart tart star trash rash shark
+yuuyu uyuuy yuyyu uuyuy yyuyu yuyuu uyuyy yuyuy uuyuy yyuyu
+say day hay lay jay ray stay tray stray shy sly dry fry sky
+rug jug hug dug lug tug full dull hull gull gust dust just
+fur jury sugar truly ugly usual study duty fluffy guard
+just a usual day; a rusty tray; that lady shall study art;
+a sturdy hut; daddy has a fur hat; truly a hard day; aha;
+guards start at dusk; a lass shall trust that sad guy;
 ENDEX.
-LESSON 4. LITTLE FINGERS.
+LESSON 4. INDEX FINGERS: BOTTOM ROW.
 
-мизинцы
-INFO_EN: little fingers
+V и B - левым указательным, N и M - правым
+INFO_EN: V and B with the left index finger, N and M with the right one
 TEXT:
-zpzzp qz/zp pqzap paqpa pqqp/ zpaaq q/apq //z/a
-aqqpp azaqp zq/pq /aa/p /apa/ aqp/a pzqaa aq/qz
-zpz/a ppzp/ paqq/ ppap/ pappq qazpz qp//q qaqz/
-sjpvf rhacy upgyq yqjei tprue y;afp alzz, zi/gi
-meadh swqaf hd/fa mlaaz mabil aqgxl u,/af qa.jr
-flaav va/wt jmfqz aokxt zhd;d uzsay kaary r/vkd
-said see way the low had find my hat number side
-lad sad they turn find ice for fun dad dad salad
-get day salad gas half shall first at life into
+vbbvb bvbbv vbvvb bbvbv vvbvb vbvbb bvbvv vbvbv bbvbv vvbvb
+vat bad bag bar bat bus but buy tab lab dab jab grab brag
+nmmnm mnmmn nmnnm mmnmn nnmnm nmnmm mnmnn nmnmn mmnmn nnmnm
+man an and ant ham jam ran run sun fun nut mum mud gum hum
+any many van than hand land band sand brand grand stand
+a man ran a farm; my baby has a tan; my dad and aunt;
+lava bank navy army dumb thumb bunny sunny funny nanny
+a funny man sang a ballad; mark a small bag; hum a bar;
+that army van runs far and a man drums as hard as that;
+a smart lad and a bad bully; mum must brush a navy rug;
 ENDEX.
-LESSON 5. COMMON WORDS.
+LESSON 5. MIDDLE FINGERS: E AND I.
 
-все буквы
-INFO_EN: all the letters
+E - левым средним пальцем, I - правым
+INFO_EN: E with the left middle finger, I with the right one
 TEXT:
-or turn pay week week they lad lad day just down
-aqua will truth ran truth come week apple to he
-quiz fall on plan aim glass be in call then if
-now dad what dad said her truth for their glass
-number owl hunt could aqua side said a make life
-hall as on about fruit about desk out first for
-quiz could die aim low see many ride they day that
-go run long is with fruit word by just when come
-this week paper zip your look then side from down
-she van into water call come lad on people is
+ieeie eieei ieiie eeiei iieie ieiee eieii ieiei eeiei iieie
+see fee bee die lie tie sit hit bit fit kid lid dig big
+if is it in he me be she her the them then there these
+said like life time five mine side kind find girl fire
+red bed head read bread dead free tree three green steel
+their friends like the idea; she is a little tired;
+the girl said she needs time; her friend is in the yard;
+they are at the little market near the river;
+many birds sing in early summer; the sun shines bright;
+the kids had dinner; the baby finally feels tired;
 ENDEX.
-LESSON 6. FREQUENT SYLLABLES.
+LESSON 6. RING FINGERS: W AND O.
 
-набирайте слитно и ритмично
-INFO_EN: type smoothly and rhythmically
+W - левым безымянным пальцем, O - правым
+INFO_EN: W with the left ring finger, O with the right one
 TEXT:
-ananof anannt ananse ananen ananal ananat ananan
-ououof ououst ououio ouount ououat ououis ououon
-asasnd asasse asasnt asasas asasas asasar asasan
-ofofan ofofat ofofng ofofti ofofar ofofis ofofes
-totoat tototi totoon totoen totong totoer totore
-ititer ititon ititor ititan ititan ititha ititnd
-ngngnd ngngte ngngen ngngon ngnger ngngst ngngle
-titien tition titiio titior titiof titihe titith
-rereou rereha rerete rerent rereat rereis rerest
-ioioof ioioth ioioan ioioen ioioar ioiong ioioor
+owwow wowwo owoow wwowo oowow owoww wowoo owowo wwowo oowow
+to of on or no so do go to of on or no so do go to of on
+old how now who was way won own owl saw law raw new few
+word work world wood would wool wolf worm wore swore sword
+good food moon soon look took book foot root door noon roof
+we know how to work with two of our old friends;
+who wrote that book; it was fun to read about snow;
+follow the yellow road to town; do not slow down;
+our house is below those hills; a window looks out;
+you should not worry about tomorrow; enjoy the flowers;
 ENDEX.
-LESSON 7. SENTENCES.
+LESSON 7. C, X, COMMA AND PERIOD.
+
+C и запятая - средними пальцами, X и точка - безымянными
+INFO_EN: C and comma with the middle fingers, X and period with the ring fingers
+TEXT:
+xccxc cxccx xcxxc ccxcx xxcxc xcxcc cxcxx xcxcx ccxcx xxcxc
+can car cat act ace arc ice cut cub cab cod cow such each
+box fox six fix tax wax mix axe next text exit exam flex
+cat, dog, cow, fox, deer, duck, hen, ox, lamb, horse.
+lock, rock, sock. duck, luck, truck. back, sack, black.
+tea, rice, corn, milk, bread, butter, cocoa, and six eggs.
+the next exam is soon. check the text, correct the errors.
+each actor likes to act, sing, and dance in the circus.
+come back soon. call me, text me, or just wave, ok.
+six cats sat in a box. the fox chose to relax nearby.
+ENDEX.
+LESSON 8. LITTLE FINGERS: Q, P, Z.
+
+Q и Z - левым мизинцем, P - правым
+INFO_EN: Q and Z with the left little finger, P with the right one
+TEXT:
+zqqzq qzqqz zqzzq qqzqz zzqzq zqzqq qzqzz zqzqz qqzqz zzqzq
+up pop pup pep pip pipe pet pea pan pen pig pin pit nap
+quit quiz quick queen quest quiet quite aqua equal squad
+zoo zero zone size doze maze gaze lazy hazy jazz fizz buzz
+apple paper pepper puppy happy copper pumpkin pack park
+a quick zip. pack up, please. a dozen ripe plums.
+the queen played a quiz. the prize was a puzzle, not gold.
+squeeze a frozen pizza, then top it with spicy peppers.
+the lazy puppy jumps up, barks, and quietly takes a nap.
+prize, quiz, jazz, pizza, equip, plaza, opaque, zigzag.
+ENDEX.
+LESSON 9. APOSTROPHE, HYPHEN AND SLASH.
+
+апостроф, дефис и косую черту нажимает правый мизинец
+INFO_EN: the apostrophe, hyphen and slash belong to the right little finger
+TEXT:
+it's let's that's what's he's she's here's there's who's.
+don't can't won't isn't aren't wasn't didn't couldn't.
+we're you're they're we've you've they've we'll it'll.
+dad's car, the dog's bone, the cat's paws, a child's toy.
+well-known, full-time, part-time, up-to-date, self-made.
+twenty-one, thirty-two, sixty-six, x-ray, t-shirt, e-mail.
+and/or, yes/no, on/off, he/she, km/h, input/output, a/c.
+the word 'yes' is short; so is 'no' - but 'maybe' isn't.
+she's a well-known author; her new book isn't out yet.
+let's plan a two-day trip - it's been far too long.
+ENDEX.
+LESSON 10. REPEATED ENDINGS.
+
+печать повторяющегося текста: частые окончания
+INFO_EN: typing repetitive text: common endings
+TEXT:
+ing ing ing sing sing ring ring thing thing bring bring
+tion tion tion nation nation action action motion motion
+sion sion sion vision vision mission mission passion
+ment ment ment moment moment payment payment document
+ness ness ness kindness kindness darkness darkness
+able able able table table cable cable usable enable
+ate ate ate late late date date state state create
+ous ous ous famous famous nervous nervous joyous
+ive ive ive give give live live active active drive
+ful ful ful useful useful careful careful joyful
+less less less useless useless careless endless
+ly ly ly only only early early daily daily lovely
+ed ed ed used used asked asked needed needed played
+er er er over over under under never never number
+ight ight light light night night right right sight
+ity ity ity city city unity unity reality quality
+ture ture ture nature nature future future picture
+ther ther ther other other father mother whether
+ing tion sion ment ness able ate ous ive ful less ly ed er
+action moment kindness table nervous active useful early
+er ed ly less ful ive ous ate able ness ment sion tion ing
+ENDEX.
+LESSON 11. REPEATED PREFIXES.
+
+печать повторяющегося текста: приставки
+INFO_EN: typing repetitive text: prefixes
+TEXT:
+un un un undo undo unfair unfair unlock unlock untie
+re re re redo redo rename rename return return rebuild
+pre pre preview preview prepare prepare predict predict
+dis dis dislike dislike disagree disagree discover
+mis mis mistake mistake mislead mislead misspell
+in in inside inside income income invite invite inform
+im im import import improve improve impress impress
+ex ex exit exit export export expand expand expect
+con con contain contain control control connect
+com com compare compare common common complete
+de de decide decide decode decode deliver detect
+en en enjoy enjoy enable enable encode enter enter
+over over overall overall overtake overtake overlook
+sub sub subway subway submit submit subject subject
+inter inter internet internet interview interval
+trans trans transfer transfer translate transport
+un re pre dis mis in im ex con com de en over sub inter
+sub over en de com con ex im in mis dis pre re un trans
+ENDEX.
+LESSON 12. REPEATED ROOTS.
+
+печать повторяющегося текста: корни
+INFO_EN: typing repetitive text: word roots
+TEXT:
+port port export export report report import support
+form form inform inform reform reform perform uniform
+spect spect inspect inspect respect respect aspect
+dict dict predict predict verdict verdict dictate
+scrib scribe describe subscribe scribble script
+struct struct structure structure construct instruct
+tract tract attract attract contract contract extract
+vis vis vision vision visit visible video evidence
+ject ject object object project project inject reject
+graph graph graphic graphic paragraph photograph
+phon phone phone telephone symphony microphone
+press press express express impress compress
+gram gram program program diagram diagram grammar
+vert vert convert convert invert divert advert
+log log logic logic biology geology catalog dialog
+port form spect dict script struct tract vis ject graph
+report inform respect predict describe construct attract
+ENDEX.
+LESSON 13. REPEATED WORDS.
+
+печать повторяющегося текста: эти слова задействуют все пальцы
+INFO_EN: typing repetitive text: these words use every finger
+TEXT:
+and and and and and and and and and and and and and and and
+back back back back back back back back back back back back
+big big big big big big big big big big big big big big big
+from from from from from from from from from from from from
+have have have have have have have have have have have have
+just just just just just just just just just just just just
+next next next next next next next next next next next next
+people people people people people people people people
+quiz quiz quiz quiz quiz quiz quiz quiz quiz quiz quiz quiz
+the the the the the the the the the the the the the the the
+with with with with with with with with with with with with
+you you you you you you you you you you you you you you you
+and back big from have just next people quiz the with you
+you with the quiz people next just have from big back and
+just the people with big quiz from next back and you have
+quiz next you have people just and from the big with back
+ENDEX.
+LESSON 14. FREQUENT WORDS.
+
+самые частые английские слова: набирайте каждое слитно
+INFO_EN: the most frequent English words: type each one as a whole
+TEXT:
+the to and of a in is for that you it on with this was be as
+are have at he not by but from my or we an your all so his
+they me if one can will just like about up out what has when
+more do no were who had their there her which time get been
+would she new people how some also them now other its our
+than good only after first him into know see two make over
+think any then could back these us want because go well way
+most much very where even should may here need really did
+right work year being day too going before off why made still
+take got many never those life say world down great through
+last while best such love man home long look something use
+ENDEX.
+LESSON 15. SENTENCES.
 
 предложения, содержащие все буквы
 INFO_EN: sentences that use every letter
@@ -102,49 +269,289 @@ the five boxing wizards jump quickly.
 we type a little faster every single day.
 keep your eyes on the text, not on the keys.
 ENDEX.
-LESSON 8. NUMBER ROW.
+LESSON 16. NUMBER ROW.
 
-цифры верхнего ряда
+цифры верхнего ряда: после каждого знака - в исходную позицию
+в последней строке * набирается с Shift (это Shift+8)
 RELIEF: 20
-INFO_EN: digits of the number row
+INFO_EN: digits of the number row: go back home after every character
+INFO_EN: in the last line, * is typed with Shift (Shift+8)
 TEXT:
-47 00 74 04 32 87 65 27 47 35 78 81 07 93 61 78 21
-43 49 62 08 94 89 16 96 78 43 79 20 61 55 77 11 27
-052 457 947 843 324 894 367 859 386 457 573 815
-688 702 635 712 063 960 114 255 020 343 863 479
-2954 8492 8292 5743 8891 8838 4839 0136 8085 8677
-1016 2988 3147 3626 6899 4576 7591 5568 7695 9648
-53021 79790 17521 14801 99070 30241 83231 72163
-71617 00180 91270 78217 00387 92284 31711 22423
+77887 87788 78778 88787 77878 78788 87877 78787 88787 77878
+hello7 white8 apple7 green8 house7 river8 table7 cloud8
+56656 65665 56556 66565 55656 56566 65655 56565 66565 55656
+paper5 stone6 light5 water6 music5 night6 plant5 train6
+90090 09009 90990 00909 99090 90900 09099 90909 00909 99090
+chair9 beach0 bread9 clock0 dress9 earth0 field9 grape0
+34434 43443 34334 44343 33434 34344 43433 34343 44343 33434
+jelly3 lemon4 month3 north4 ocean3 piano4 quilt3 radio4
+12212 21221 12112 22121 11212 12122 21211 12121 22121 11212
+tiger1 uncle2 voice1 wagon2 x-ray1 yacht2 zebra1 frog2
+room12 gate34 page56 seat78 line90 floor15 bus23 zone46
+1-2 3-4 5-6 7-8 9-0 a=1 b=2 c=3 x-y e-mail pre-2000 4-6
+7-5=2 9-3=6 12-4=8 15-7=8 20-9=11 36/4=9 48/6=8
+6*8=48 37-22=15 7*9=63 81/9=9 100-1=99 4*5=20 3*12=36
 ENDEX.
-LESSON 9. CAPITAL LETTERS.
+LESSON 17. CAPITAL LETTERS.
 
-Shift нажимает мизинец другой руки
+Shift нажимает мизинец другой руки:
+в первой строке правый Shift, во второй левый
 RELIEF: 30
-INFO_EN: press Shift with the little finger of the other hand
+INFO_EN: press Shift with the little finger of the other hand:
+INFO_EN: right Shift in the first line, left Shift in the second one
 TEXT:
-Each DESK At Nut Hurt Write She PLAN Hall Ask Made
-And Been Other Of Could Their NUT Great Come Were
-No Map Made Been Who ADD BEEN My Pay Have SEE Aim
-When Salad FUN Way Two Many Hurt Other Life See
-How Plan Ask She TIME Shall People QUIZ Would Them
-Hunt Lazy Number HER Pay Out Turn Do Did Dad Her
-Number No Map An WHO PLAN He Lake Dad Write She
-Did Far Hunt Number JUST Them AN BE Old PLAN FLASH
-Glass Some Come Up Nut AS Happy There Run This Bar
+Adam Beth Carl Dave Emma Fred Gary Rose Sara Tom Victor
+Harry Ivan Jane Kate Liam Mary Nina Olga Paul Uma Yvonne
+Monday Tuesday Wednesday Thursday Friday Saturday Sunday
+January February March April May June July August
+September, October, November and December end the year.
+London Paris Rome Berlin Madrid Tokyo Cairo Lima Oslo
+Canada Brazil India Japan Egypt Kenya Chile Peru Spain
+My name is Anna. I live in Boston with my brother Max.
+Tom and I met Kate in New York last Friday afternoon.
+USA UK EU UN NASA NATO TV PC PDF USB CD DVD GPS ATM
+STOP. EXIT. OPEN. CLOSED. NO SMOKING. DO NOT DISTURB.
+The Nile is a river in Africa; the Alps are in Europe.
 ENDEX.
-LESSON 10. SYMBOLS.
+LESSON 18. PUNCTUATION WITH SHIFT.
 
-знаки верхнего регистра
-RELIEF: 40
-INFO_EN: shifted symbols
+двоеточие, кавычки, вопросительный и восклицательный знаки,
+скобки набираются с Shift
+RELIEF: 30
+INFO_EN: the colon, quotes, question and exclamation marks
+INFO_EN: and parentheses are typed with Shift
 TEXT:
-$:# ?_? !*+ ?$: !#? "$@ ?)" ^?+ #:* @?? &"! _@*
-$*@ _^# ^$+ !#+ *(? #*" #%& &$# !%) "%^ :#% *@^
-@#( !_? :_? $(* "%@ %:$ ^&% $?$ @&% &?# !"+ %#_
-(^( #*! :"( %#^ &!? &$% )## "#( :$+ #$) @"@ ?)+
-#$# )_+ _:$ )%$ !@+ +(& "+? !(: ^^% "_" *@! &?:
-_%$ #)" ^!# +^) )"! ^(? *(@ @^+ $"" "?^ :+" &):
-"@+ **( !(: (#! $@$ )## @%% ("! !@? ++$ %!" )_)
-+*@ ^"@ +#! %@* *)( :%@ @@& ?#( )$" $#_ )*+ &#"
+Who? What? Where? When? Why? How? Which one? Whose is it?
+Stop! Wait! Look out! Run! Jump! Help! Well done! Great!
+Note: bring these things: a pen, a map, and your phone.
+"Yes," she said. "No," he replied. "Maybe," I added.
+"Are you ready?" asked Tom. "Almost!" said Kate.
+The train leaves soon (don't be late!) from platform two.
+He asked: "Can I help?" She smiled: "Yes, please!"
+Our team won (finally!), so everyone was happy: no tears.
+What a day! Is it really Friday already? (It is.)
+Dear Sir or Madam: I am writing to ask about your offer.
+ENDEX.
+LESSON 19. SHIFTED NUMBERS: ! @ # $ %
+
+клавиши верхнего регистра нажимайте мизинцем свободной руки,
+после каждого знака возвращайте пальцы в исходную позицию
+RELIEF: 40
+INFO_EN: press Shift with the little finger of your free hand,
+INFO_EN: return your fingers to the starting position after every character
+TEXT:
+wow! yes! no! go! stop! now! run! hey! oh! ok! bye! ha!
+ann@mail.com bob@site.org info@shop.net @home @work @joe
+#1 #2 #3, room #7, item #12, flight #450, song #9, #fun
+$1 $5 $10 $20 $50 $100, US$ 35, MY$ 80, $4.99, $1,000
+1% 5% 10% 25% 50% 75% 100%, a 7% tax, 30% off, 2% milk
+Save 20% on items #3 and #4! Pay $45 at shop@web.com!
+Sale! 50% off all bags: $12.50 each, our #1 choice!
+Email sales@acme.com today: we'll refund 100% of $99!
+"Wow!" wrote @max. "Only $8? That's 40% less, item #5!"
+ENDEX.
+LESSON 20. SHIFTED NUMBERS: ^ & * ( ) _ +
+
+клавиши верхнего регистра нажимайте мизинцем свободной руки,
+после каждого знака возвращайте пальцы в исходную позицию
+RELIEF: 40
+INFO_EN: press Shift with the little finger of your free hand,
+INFO_EN: return your fingers to the starting position after every character
+TEXT:
+^up^ ^take^ ^note^ ^top^ 2^3 x^2 y^n 10^6 e^x n^2 m^3
+tom & jerry, salt & pepper, rock & roll, R&D, Q&A, A&M
+*bold* *new* Earth* star* note* 3*4=12 5*5=25 a*b*c
+(a) (b) (c) f(x) g(y) sin(x) max(a, b) (see page 5) (ok)
+user_id file_name first_name last_name my_photo_2 _temp_
+a+b=c x+y=z 2+2=4 7+8=15 100+25=125 C++ +1 +44 A+ B+
+(2+3)*4=20, (x_1 + x_2) & y^2, *very* important (p. 8).
+Earth* is about (150 +/- 2.5) million km from the Sun.
+ENDEX.
+LESSON 21. BRACKETS AND CODE.
+
+скобки, косые черты и другие знаки из программ и командной строки
+RELIEF: 40
+INFO_EN: brackets, slashes and other characters used in code and terminals
+TEXT:
+[0] [1] [2] a[i] b[j] list[n] [a-z] [A-Z] [0-9] [sic]
+{SET} {GET} {name} {id} {a, b} {x: 1} {"key": "value"}
+<b>bold</b> <i>text</i> <p> </p> <br> if x<10 and y>=2
+C:\Users\Anna\Docs\new.txt D:\temp\data.csv \n \t \\
+yes|no true|false cat log.txt | sort | uniq > out.txt
+`ls` `pwd` `git status` ~/music ~/photos ~5 min ~100 km
+if (a > b) { max = a; } else { max = b; }
+for (i = 0; i < n; i++) { sum += list[i]; }
+print("Hello, world!"); return {"ok": true, "n": 42};
+const sq = (x) => x * x; let m = [1, 2, 3].map(sq);
+ENDEX.
+LESSON 22. NUMBERS IN TEXT.
+
+даты, время, цены, адреса: цифры и знаки в обычном тексте
+RELIEF: 30
+INFO_EN: dates, times, prices and addresses: digits in everyday text
+TEXT:
+At 9:15 a.m. on May 7 the first train left for York.
+Call +1 (555) 010-2345 or visit room 304 before 5:30 p.m.
+The price rose from $12.50 to $14.00, an increase of 12%.
+She lives at 221 Baker Street, apartment 5B, London NW1.
+Pi is about 3.14159; a mile is 1.609 km; 1 kg = 2.205 lb.
+In 1969, people walked on the Moon for the first time.
+Our shop is open 24/7 from June 1 to August 31, 2027.
+Flight #812 departs at 18:45 from gate 23, seats 14A-14F.
+Water boils at 100 C (212 F) and freezes at 0 C (32 F).
+Order #4567: 3 pens, 12 notebooks & 1 map = $27.80 total.
+She came 1st, 2nd and 3rd on the 4th, 5th and 6th of July.
+ENDEX.
+LESSON 23. RANDOM VOWELS AND LETTERS.
+
+случайные буквы не дают угадывать слова: не торопитесь
+INFO_EN: random letters keep you from guessing words: take your time
+TEXT:
+euaia ooyoe aoaoo uayoi yeuai aayua oyeoy aueoo ueiey eoiao
+audio aqua idea area eerie ooze queue quiet opaque yoyo
+aaiey yiiue uauye oyoyu iuoui aaioi ooueu eeaei eeuui uyueo
+beautiful, obvious, serious, curious, previous, sequoia.
+hsrel tpusc tapir hgwpr rpmue hueqm xavyc fysbj yaipt xmwzn
+jazz quiz fizz jinx onyx lynx myth glyph crypt rhythm
+hjdxm pecca mrjzy bhqrl iyfdi gauzi zigfj juxlc tkvmq hfhpi
+zodiac vortex kayak jockey squawk pixel waltz hymn nymph
+tixlz wxuqa oyhub fdlph mrdsh axgni fymfy zcett oeeaa gygff
+ENDEX.
+LESSON 24. OPEN SYLLABLES.
+
+набирайте слитно и ритмично
+INFO_EN: type smoothly and rhythmically
+TEXT:
+aoie aoie aoie uaei uaei uaei oiea oiea oiea eaou eaou
+babebibobu babebibobu dadedidodu dadedidodu
+fafefifofu fafefifofu gagegigogu gagegigogu
+banana tomato potato camera cinema domino salami volcano
+hahehihohu hahehihohu jajejijoju jajejijoju
+lalelilolu lalelilolu mamemimomu mamemimomu
+solo hero zero veto memo data sofa cola toga kilo lava
+naneninonu naneninonu papepipopu papepipopu
+rareriroru rareriroru sasesisosu sasesisosu
+safari kimono pagoda tuxedo karate origami nobody melody
+tatetitotu tatetitotu vavevivovu vavevivovu
+wawewiwowu wawewiwowu yayeyiyoyu zazezizozu
+coyote tornado hotel motel pilot bonus focus virus tulip
+ENDEX.
+LESSON 25. CLOSED SYLLABLES.
+
+меняется только гласная: держите ровный ритм
+INFO_EN: only the vowel changes: keep an even rhythm
+TEXT:
+bag beg big bog bug bat bet bit bot but ban ben bin bun
+pan pen pin pun pat pet pit pot put pack peck pick puck
+lack lick lock luck last lest list lost lust lass less
+man men mad mid mud ham hem him hum mat met mitt mutt
+tan ten tin ton tun cap cop cup cat cot cut dad did dud
+sat set sit sang sing song sung rack rick rock ruck
+dan den din don dun fan fen fin fun lad led lid
+rabbit kitten basket helmet picnic napkin velvet tunnel
+contest insect pumpkin public sandwich traffic muffin
+ENDEX.
+LESSON 26. BLENDS AND DIGRAPHS.
+
+частые сочетания букв: набирайте каждое одним движением
+INFO_EN: common letter pairs: type each one as a single movement
+TEXT:
+ch ch chip rich much each such chat chin cheap coach beach
+sh sh shop ship fish wish dish cash push shape shelf brush
+th th the this that them then with both month earth thing
+wh wh what when where which while white whale wheat whisk
+ph ph phone photo graph alphabet dolphin elephant trophy
+qu qu quick quiet queen quote equal liquid square request
+ck ck back black check clock pick stick truck neck lucky
+ng nk sing song king long ring young bank pink think drink
+bl cl fl gl pl sl blue clean flag glad plum slow flower
+br cr dr fr gr pr tr brown crown dress frog green price
+sc sk sm sn sp st sw scan skin smile snow spin star swim
+str spl spr shr street split spring shrimp strong sprout
+nd nt mp ld rt lt and ant lamp cold part belt jump sand
+st ft ct pt mb best left gift fact act kept slept comb lamb
+tw dw twin twice twelve twenty between dwell dwarf dwindle
+ENDEX.
+LESSON 27. DOUBLE LETTERS AND VOWEL PAIRS.
+
+двойные буквы и пары гласных
+INFO_EN: double letters and pairs of vowels
+TEXT:
+ll ll all ball hill tell will yellow hello balloon follow
+ss ss pass miss boss class dress lesson glass success
+ee oo see tree green sleep book good moon foot cookie
+tt ff rr pp butter letter coffee offer carry arrow apple
+mm nn cc summer common dinner funny account occur soccer
+ea ea sea tea eat read bread great beach weather dream
+ou ai out our about round rain train again paint waiting
+oa oi oy boat road coat oil coin join boy toy enjoy royal
+ie ei pie tie field chief receive eight weigh friend
+au aw ew ow cause sauce draw lawn new grew how slow
+ui ue fruit juice suit blue true glue cruel bookkeeper
+ENDEX.
+LESSON 28. CONTROL: STOP IN TIME.
+
+слово растёт по букве: учитесь вовремя останавливаться
+INFO_EN: each word grows letter by letter: learn to stop in time
+TEXT:
+w we wel welc welco welcom welcome welcomed
+c co com comp compu comput compute computer computers
+k ke key keyb keybo keyboa keyboar keyboard keyboards
+p pr pro prog progr progra program programs programmer
+t th tho thou thoug though through thorough thoroughly
+m mo mou moun mount mounta mountai mountain mountains
+u un und unde under unders underst understa understand
+car card cards care cared careful carefully careless
+the then them theme these there their theirs therefore
+ENDEX.
+LESSON 29. LETTERS AND E-MAIL.
+
+деловое письмо и электронная почта
+RELIEF: 30
+INFO_EN: a business letter and an e-mail
+TEXT:
+Dear Ms. Clark, thank you for your letter of March 3.
+We are pleased to confirm your order (No. 2456) for 15
+desks, 12 chairs and 4 shelves: $1,860 (tax included).
+We will deliver them to 48 Elm Street by April 11.
+If you have any questions, please call (555) 010-7788.
+Sincerely yours, John R. Smith, Smith & Sons Co., Boston
+From: j.smith@example.com, to: anna.clark@example.org
+Subject: Re: order #2456 - new delivery date (April 9!)
+Hi Anna! Just a quick note: your desks will ship early.
+Track them here: https://www.example.com/track?id=2456
+All the best, John. P.S. Thanks for the photos & the tip!
+ENDEX.
+LESSON 30. A SHORT STORY.
+
+связный текст: следите за знаками препинания
+RELIEF: 20
+INFO_EN: a connected text: watch the punctuation
+TEXT:
+The old lighthouse on the hill had been dark for years,
+but one foggy evening Mia saw a faint glow in its window.
+"Look!" she whispered. "There's somebody up there!"
+Her brother Jack shrugged: "It's only a reflection, silly."
+Still, he took a flashlight, two apples, and Dad's coat.
+The door creaked; inside, 127 steps spiraled upward.
+At the top they found a lantern, a map, and a gray cat.
+The map had a red cross, a date (June 5) and five words:
+"For whoever keeps the light." Mia grinned at her brother.
+"Well," said Jack, "I guess that means us - got a match?"
+ENDEX.
+LESSON 31. TYPING WELL.
+
+последний урок курса
+RELIEF: 20
+INFO_EN: the last lesson of the course
+TEXT:
+Good typing is not about speed alone; it's about rhythm.
+Keep your wrists relaxed and your eyes on the screen.
+Feel the bumps on F and J, and let your fingers do the rest.
+When you make a mistake, don't rush: slow down and go on.
+Ten or fifteen minutes a day is better than an hour a week.
+First comes accuracy, then speed; never the other way round.
+With practice, your fingers will find every key on their own,
+and you won't even think about where the letters are.
+Congratulations: you've reached the end of the course!
 ENDEX.
