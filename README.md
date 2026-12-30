@@ -9,6 +9,10 @@
 
 *English: a modern Windows port of "Virtuoso", a 1990s Russian touch-typing trainer. One portable exe, plain-text lessons and profiles, a single C# source file, no dependencies beyond .NET Framework 4.x. The scoring rules were recovered by disassembling the original. The interface is available in Russian and English. The Russian lessons come from the original; the English and numeric-keypad courses are new.*
 
+## Скриншоты
+
+<img src="docs/screenshots/Main_Window_Rus.png" alt="Экран тренировки" width="700"> <img src="docs/screenshots/Main_Window_Eng.png" alt="Экран тренировки" width="700">
+
 ## Что умеет
 
 - **Три курса:** русский, английский и цифровой блок (правая часть клавиатуры: цифры, `+ - * /`, точка, Enter).
