@@ -2,15 +2,26 @@ name: release
 
 # Релиз создаётся при публикации тега вида v1.0.0:
 #   git tag v1.0.0 && git push origin v1.0.0
+# Ручной запуск (Actions → release → Run workflow) собирает только версию для macOS
+# из выбранной ветки и добавляет (или заменяет) её архив в уже существующем релизе.
 on:
   push:
     tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Тег существующего релиза, например v1.1.1
+        required: true
 
 permissions:
   contents: write
 
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+
 jobs:
-  release:
+  windows:
+    if: github.event_name == 'push'
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,13 +41,46 @@ jobs:
           Copy-Item src/logo.ico "$root/source/"
           Copy-Item .github/release/build.bat "$root/source/"
           Copy-Item LICENSE $root/
-          Compress-Archive -Path $root -DestinationPath "Virtuoso-${{ github.ref_name }}.zip"
+          Compress-Archive -Path $root -DestinationPath "Virtuoso-$env:TAG.zip"
 
-      - name: Создание релиза
-        shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create "${{ github.ref_name }}" "Virtuoso-${{ github.ref_name }}.zip" `
-            --title "Виртуоз ${{ github.ref_name }}" `
-            --notes-file .github/release/notes.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: Virtuoso-*.zip
+
+  macos:
+    # Intel-машина: раннеры Apple Silicon (macos-latest) бывают перегружены и не выделяются, а программа
+    # всё равно собирается для обеих архитектур. Когда образ Intel уберут, замените на macos-latest.
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Сборка и архив
+        run: sh .github/release/package-mac.sh "$TAG"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: Virtuoso-*-macOS.zip
+
+  publish:
+    needs: [windows, macos]
+    if: ${{ !cancelled() && needs.macos.result == 'success' && (github.event_name == 'workflow_dispatch' || needs.windows.result == 'success') }}
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: assets
+          merge-multiple: true
+
+      - name: Новый релиз
+        if: github.event_name == 'push'
+        run: gh release create "$TAG" assets/*.zip --title "Виртуоз $TAG" --notes-file .github/release/notes.md
+
+      - name: Сборка для macOS в существующий релиз
+        if: github.event_name == 'workflow_dispatch'
+        run: gh release upload "$TAG" assets/*-macOS.zip --clobber

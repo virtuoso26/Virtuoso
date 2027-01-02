@@ -322,7 +322,7 @@
 
 ## Где это в коде
 
-Все правила собраны в файле [`src/Virtuoso.cs`](../src/Virtuoso.cs):
+Все правила собраны в файле [`src/Virtuoso.cs`](../src/Virtuoso.cs). Версия для macOS повторяет их в [`src/mac/Virtuoso.swift`](../src/mac/Virtuoso.swift) (`Rules`, `press`, `endLine`, `restartLine`, `gauge`, `Lesson.load`), поэтому правила меняются в обоих файлах сразу.
 
 | Что | Где |
 |---|---|

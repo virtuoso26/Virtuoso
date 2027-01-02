@@ -23,3 +23,27 @@ jobs:
         with:
           name: Virtuoso
           path: dist/
+
+  macos:
+    # Intel-машина: раннеры Apple Silicon (macos-latest) бывают перегружены и не выделяются, а программа
+    # всё равно собирается для обеих архитектур. Когда образ Intel уберут, замените на macos-latest.
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Сборка через build-mac.sh
+        run: ./build-mac.sh
+      - name: Проверка результата
+        run: |
+          app=dist/Virtuoso.app
+          for f in "$app/Contents/MacOS/Virtuoso" "$app/Contents/Resources/Virtuoso.icns" \
+                   dist/lessons/ru.txt dist/lessons/en.txt dist/lessons/num.txt; do
+            test -f "$f" || { echo "Нет файла $f"; exit 1; }
+          done
+          lipo "$app/Contents/MacOS/Virtuoso" -verify_arch arm64 x86_64
+          codesign --verify --strict "$app"
+          # zip сохраняет права на запуск, в отличие от артефакта из папки
+          ditto -c -k --norsrc --noextattr --keepParent dist Virtuoso-macOS.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Virtuoso-macOS
+          path: Virtuoso-macOS.zip
